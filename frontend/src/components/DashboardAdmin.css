@@ -1,0 +1,316 @@
+.page-layout {
+  display: flex;
+  flex-direction: column;
+  /* center main content horizontally for typical laptop views */
+  align-items: center;
+  justify-content: center;
+  background: #f9f9fb;
+}
+.dashboard-container {
+  padding: 9px 13px;
+  font-family: Poppins, sans-serif;
+  font-size: 14px; /* increased by ~10% for larger elements */
+  max-width: 1100px; /* slightly wider to accommodate larger elements */
+  width: 100%;
+  margin: 0 100px auto 380px;
+}
+
+/* Cards Row */
+.cards-row {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr); /* 5 cards per row */
+  gap: 10px;
+  margin-bottom: 26px;
+}
+
+.card-box {
+  background: #fff;
+  padding: 7px 9px; /* increased padding ~10% */
+  border-radius: 11px;
+  box-shadow: 0 4px 10px #00000022;
+  text-align: center;
+  min-height: 88px; /* increased ~10% */
+}
+
+.progress-ring {
+  --size: 58px; /* increased ring size by ~10% */
+  width: var(--size);
+  height: var(--size);
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: auto;
+  background: conic-gradient(var(--c) calc(var(--p) * 1%), #ddd 0);
+}
+
+.circle-inner {
+  background: #fff;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 700;
+  font-size: 0.82rem;
+}
+
+.yellow { background: radial-gradient(circle, #fff, #ffdd57); color: #e1ff00; }
+.green { background: radial-gradient(circle, #fff, #9cff9c); color: #04ff04; }
+.red { background: radial-gradient(circle, #fff, #ffa6a6); color: #ff0000; }
+
+/* Charts Section */
+.charts-section {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.bar-chart {
+  width: 60%;
+  background: #fff;
+  padding: 9px;
+  border-radius: 9px;
+  box-shadow: 0 4px 10px #00000014;
+  height: 308px; /* increased by ~10% */
+}
+
+.donut-chart {
+  width: 40%;
+  height: 264px; /* increased by ~10% */
+  background: #fff;
+  padding: 9px;
+  border-radius: 9px;
+  box-shadow: 0 4px 10px #00000014;
+  position: relative;
+}
+
+/* constrain chart canvases so they don't expand beyond container */
+.bar-chart canvas { max-height: 275px !important; width:100% !important; height:275px !important; }
+.donut-chart canvas { width:100% !important; height:100% !important; }
+
+.donut-center {
+  position: absolute;
+  top: 39%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 18px;
+  font-weight: 700;
+}
+
+/* Headings inside cards */
+.card-box h3 {
+  margin: 6px 0 3px;
+  font-size: 0.72rem;
+  font-weight: 600;
+}
+.card-box h2 {
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.donut-chart .legend {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 10px;
+}
+
+.donut-chart .legend-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.donut-chart .legend-color {
+  width: 10px;     /* reduce size */
+  height: 10px;    /* reduce size */
+  border-radius: 2px; /* small corner → square shape */
+  display: inline-block;
+}
+
+
+/* User Dashboard Styles  */
+
+/* -------- USER DASHBOARD CARDS GRID -------- */
+.cards-grid-user {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px; /* reduced gap */
+  margin-bottom: 25px;
+  justify-items: center;
+}
+
+/* -------- CARD BOX FOR USER -------- */
+.card-box-user {
+  width: 70%;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 8px; /* reduced padding */
+  box-shadow: 0 4px 12px #00000015;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* -------- PROGRESS RING (CIRCLE) -------- */
+.progress-ring-user {
+  --size: 65px;
+  width: var(--size);
+  height: var(--size);
+  border-radius: 50%;
+  background: conic-gradient(var(--c) calc(var(--p) * 1%), #e5e7eb 0);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 2px; /* reduced */
+}
+
+/* -------- INNER CIRCLE -------- */
+.circle-inner-user {
+  width: calc(var(--size) - 22px);
+  height: calc(var(--size) - 22px);
+  border-radius: 50%;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+  box-shadow: inset 0 0 8px #00000015;
+}
+
+.p-status {
+  margin-top: 12px; /* reduced */
+  margin-bottom: 2px; /* added to tighten */
+  font-size: 16px;
+  font-weight: 600;
+  color: #2741e7;
+}
+
+/* -------- REDUCED H2 SPACING -------- */
+.card-box-user h2 {
+  margin-top: 4px; /* reduced spacing */
+  font-size: 20px;
+  font-weight: 700;
+  color: #333;
+}
+
+
+/* -------- CHARTS SECTION -------- */
+.charts-section-user {
+  margin-top: 35px;
+  margin-left: 32px;
+  width: 90%;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px #00000015;
+}
+
+
+/* -------- BAR CHART WRAPPER -------- */
+.bar-chart-user {
+  width: 94%;
+  height: 300px;
+  margin:  23px;
+}
+
+/* Timeframe Selector Wrapper */
+.timeframe-wrapper {
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-family: Poppins, sans-serif;
+}
+
+/* Label */
+.timeframe-wrapper label {
+  font-size: 12px;
+  font-weight: 500;
+  color: #333;
+}
+
+/* Styled Dropdown */
+.timeframe-select {
+  padding: 8px 14px;
+  font-size: 12px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  background: #fff;
+  cursor: pointer;
+  transition: 0.25s ease;
+  outline: none;
+}
+
+/* Hover */
+.timeframe-select:hover {
+  border-color: #3b82f6;
+}
+
+/* Focus */
+.timeframe-select:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 4px rgba(37, 99, 235, 0.4);
+}
+
+/* Dropdown options */
+.timeframe-select option {
+  padding: 10px;
+  font-size: 12px;
+}
+
+.timeframe-container {
+  position: absolute;
+  top: 73px;       /* adjust vertically */
+  right: 80px;     /* adjust horizontally */
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: Poppins, sans-serif;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.timeframe-container select {
+  padding: 3px 8px;
+  font-size: 10px;
+  border-radius: 8px;
+  border: 1px solid #d0d0d0;
+  background: white;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+
+
+
+/* Responsive tweaks for common laptop widths */
+@media (max-width: 1366px) {
+  .progress-ring { --size: 48px; }
+  .circle-inner { width: 36px; height: 36px; font-size: 0.7rem; }
+  .donut-chart { height: 220px; }
+  .donut-center { font-size: 14px; }
+  .bar-chart { padding: 8px; }
+}
+
+@media (max-width: 1024px) {
+  .cards-grid { grid-template-columns: repeat(2, 1fr); }
+  .charts-section { flex-direction: column; }
+  .bar-chart, .donut-chart { width: 100%; }
+  .donut-chart { height: 300px; }
+}

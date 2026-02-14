@@ -1,0 +1,32 @@
+.details-container {
+  width: 90%;
+  max-width: 600px;
+  margin: auto;
+  font-family: "Poppins", sans-serif;
+}
+
+.section-title {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.details-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.label {
+  font-size: 14px;
+  font-weight: 600;
+  color: grey;
+  width: 40%;
+}
+
+.value {
+  font-size: 15px;
+  font-weight: 600;
+  width: 55%;
+  text-align: left;
+}

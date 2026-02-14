@@ -1,0 +1,163 @@
+.page-layout-profile {
+  display: flex;
+  flex-direction: column;
+  /* center children horizontally so the profile card sits in the middle */
+  align-items: center;
+  justify-content: center;
+  background: #f9f9fb;
+}
+
+/* Main profile container */
+.profile-container {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.08);
+  max-width: 900px;
+  /* use automatic horizontal margins so the container centers within its parent */
+  margin: 20px 60px auto 340px;
+  width: 100%;
+  padding: 10px 30px 30px 30px;
+  text-align: left;
+  transition: transform 0.2s ease-in-out;
+}
+
+.profile-container:hover {
+  transform: translateY(-3px);
+}
+
+/* Title */
+.profile-container h2 {
+  color: #2563eb;
+  font-size: 1.8rem;
+  text-align: center;
+}
+
+.profile-details-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0px 36px;
+  margin-bottom: 32px;
+  background-color: #f9f4f4;
+  padding: 10px;
+  border-radius: 16px;
+}
+
+.profile-field {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  font-size: 1.05em;
+  padding: 6px 0;
+}
+
+.profile-field strong {
+  min-width: 110px;
+  color: #444;
+}
+
+/* Button styling */
+button {
+  background-color: #2563eb;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  display: block;
+  margin: 0 auto;
+}
+
+button:hover {
+  background-color: #1d4ed8;
+}
+
+.pickup-table-wrapper {
+  max-height: 175px;
+  overflow-y: auto;
+  width: 100%;
+  margin-bottom: 20px;
+  background: white;
+  border: 1px solid #ddd;
+}
+
+.pickup-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.pickup-table th,
+.pickup-table td {
+  border: 1px solid #ddd;
+  padding: 5px;
+  color: black;
+  font-size: 12px;
+}
+
+.pickup-table th {
+  position: sticky;
+  top: 0;
+  background-color: #f4f4f4;
+  text-align: left;
+}
+
+.pickup-btn.picked {
+  background-color: #28a745;
+  font-size: 9px;
+  padding: 2px 4px 2px 4px;
+  border-radius: 3px;
+  margin-right: 6px;
+}
+
+.pickup-btn.cancel {
+  background-color: #dc3545;
+  font-size: 9px;
+  padding: 2px 4px 2px 4px;
+  border-radius: 3px;
+}
+
+.pickup-btn.deliver {
+  background-color: #8d8607;
+  font-size: 9px;
+  padding: 2px 4px 2px 4px;
+  border-radius: 3px;
+}
+
+.pickup-btn.handover {
+  background-color: #2f00ff;
+  font-size: 9px;
+  padding: 2px 4px 2px 4px;
+  border-radius: 3px;
+}
+
+.pickup-btn:hover {
+  opacity: 0.9;
+}
+
+.action-column {
+  display: flex;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.status-badge {
+  padding: 2px 15px 4px 15px;
+  border-radius: 20px;
+  font-size: 9px;
+  font-weight: bold;
+  color: white;
+}
+
+.pending { background-color: orange; }
+.assigned { background-color: rgb(81, 81, 202); }
+.pickedup { background-color: purple; }
+
+.received { background-color: blue; }
+.intransit { background-color: teal; }
+.delivered { background-color: green; }
+.cancelled { background-color: red; }
+.completed { background-color: #28a745; }

@@ -1,0 +1,172 @@
+.page-layout-profile {
+  display: flex;
+  flex-direction: column;
+  /* center children horizontally so the profile card sits in the middle */
+  align-items: center;
+  justify-content: center;
+  background: #f9f9fb;
+}
+
+/* Header */
+.h3Rider {
+    position: relative;
+    left: 75px;
+  font-size: 22px;
+  margin-bottom: 20px;
+  font-weight: 600;
+  color: #333;
+}
+
+
+
+/* Scrollable wrapper */
+.pickup-table-rider-wrapper {
+  max-height: 440px;
+  overflow-y: auto;
+  width: 1130px;
+  margin-left: 300px; 
+  background: white;
+  border: 1px solid #ddd;
+}
+
+/* Table */
+.pickup-table-rider {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+/* Sticky header FIX */
+.pickup-table-rider th {
+  position: sticky;
+  top: 0;
+  background: #1850eb;
+  color: white;
+  z-index: 10;
+}
+
+.pickup-table-rider thead {
+  background: #1850eb;
+  color: white;
+}
+
+.pickup-table-rider th,
+.pickup-table-rider td {
+  padding: 8px;
+  text-align: left;
+  font-size: 14px;
+  border: 1px solid #ddd;
+}
+
+/* Hover effect on table rows */
+.pickup-table-rider tbody tr:hover {
+  background: #f1f5ff;
+  transition: 0.2s ease-in-out;
+}
+
+/* Status badge styling */
+.status-badge-rider {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: capitalize;
+  display: inline-block;
+}
+
+
+
+.status-badge-rider {
+  padding: 2px 15px 4px 15px;
+  border-radius: 20px;
+  font-size: 9px;
+  font-weight: bold;
+  color: white;
+}
+
+.pending { background-color: orange; }
+.assigned { background-color: rgb(81, 81, 202); }
+.pickedup { background-color: purple; }
+.atwarehousehub { background-color: blue; }
+.intransit { background-color: teal; }
+.delivered { background-color: green; }
+.cancelled { background-color: red; }
+.completed { background-color: #28a745; }
+
+/* "Go Home" button */
+.btn-rider {
+  position: relative;
+  left: 80px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  padding: 10px 18px;
+  background: #004aad;
+  color: white;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.btn-rider:hover {
+  background: #003680;
+}
+
+/* Responsive table */
+@media (max-width: 768px) {
+  .pickup-table-rider th,
+  .pickup-table-rider td {
+    padding: 10px;
+    font-size: 13px;
+  }
+
+  .h3Rider {
+    font-size: 20px;
+  }
+}
+
+
+/* Scrollable wrapper */
+.pickup-table-admin-wrapper {
+  max-height: 440px;
+  overflow-y: auto;
+  width: 1130px;
+  margin-left: 300px; 
+  background: white;
+  border: 1px solid #ddd;
+}
+
+/* Table */
+.pickup-table-admin {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+/* Sticky header FIX */
+.pickup-table-admin th {
+  position: sticky;
+  top: 0;
+  background: #1850eb;
+  color: white;
+  z-index: 10;
+}
+
+.pickup-table-admin thead {
+  background: #1850eb;
+  color: white;
+}
+
+.pickup-table-admin th,
+.pickup-table-admin td {
+  padding: 8px;
+  text-align: left;
+  font-size: 14px;
+  border: 1px solid #ddd;
+}
+
+/* Hover effect on table rows */
+.pickup-table-admin tbody tr:hover {
+  background: #f1f5ff;
+  transition: 0.2s ease-in-out;
+}

@@ -1,0 +1,134 @@
+.page-layout-profile-rider {
+  display: flex;
+  background: #f7f9fc;
+  min-height: 100vh;
+}
+
+/* Main Container */
+.rider-profile-container {
+  margin: 30px auto;
+  padding: 25px;
+  width: 85%;
+  max-width: 850px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+/* Header */
+.rider-profile-container h2 {
+  text-align: center;
+  font-size: 24px;
+  margin-bottom: 18px;
+  color: #1a2b4c;
+}
+
+/* Profile Details */
+.profile-details-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px 20px;
+  margin-bottom: 20px;
+}
+
+.profile-field {
+  padding: 12px;
+  background: #eef3ff;
+  border-radius: 8px;
+  font-size: 15px;
+  color: #1a1a1a;
+  border-left: 4px solid #3c6ff7;
+}
+
+.go-home-btn {
+  display: block;
+  width: fit-content;
+  margin: 15px auto 0;
+  padding: 10px 20px;
+  background: #3c6ff7;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.go-home-btn:hover {
+  background: #2b58d3;
+}
+
+/* Notification Popup */
+.pickup-notification-popup {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  width: 320px;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 18px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.25);
+  animation: fadeInUp 0.4s ease;
+  border-left: 6px solid #ff9500;
+}
+
+.pickup-notification-popup h3 {
+  margin-top: 0;
+  margin-bottom: 14px;
+  text-align: center;
+  font-size: 18px;
+}
+
+.notification-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 14px;
+}
+
+/* Accept & Reject Buttons */
+.accept-btn,
+.reject-btn,
+.handover-btn {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  border: none;
+  transition: 0.3s;
+  margin: 0 6px;
+}
+
+.accept-btn {
+  background: #3caf50;
+  color: white;
+}
+
+.accept-btn:hover {
+  background: #2d8e41;
+}
+
+.reject-btn {
+  background: #ff4d4d;
+  color: white;
+}
+
+.reject-btn:hover {
+  background: #d73838;
+}
+
+.handover-btn{
+  background: #fbff09;
+}
+
+/* Popup Animation */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

@@ -1,0 +1,111 @@
+
+
+.sidebar {
+    position: fixed;
+    top: 70px;
+    left: 0;
+    width: 280px;
+    height: 100vh;
+    background-color: rgb(255, 255, 255);
+    list-style-type: none;
+    text-align: left;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3);
+    padding: 10px;
+}
+
+.sidebar ul {
+    padding: 0;
+    margin: 10px;
+}
+
+.sidebar li {
+    padding: 12px;
+    cursor: pointer;
+    border-radius: 5px;
+    margin: 0px;
+    list-style-type: none;
+    color: black;
+    font-size: 20px;
+    font-family: 'VT323', monospace;
+    font-weight: 700;
+}
+.sidebar li:hover {
+    background-color: rgb(66, 133, 244);
+    color: white;
+}
+
+.sidebar ul li a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Hide browser default marker */
+summary::-webkit-details-marker {
+  display: none;
+  
+}
+summary {
+  list-style: none;
+  cursor: pointer;
+  display: inline-block;
+  position: relative;
+  color: black;
+  padding-right: 20px;
+}
+
+summary:hover {
+  color: white;
+}
+
+
+
+/* Add custom arrow AFTER text */
+summary::after {
+  content: "▶"; /* right arrow */
+  position: absolute;
+  right: 0;
+  transition: transform 0.2s ease;
+  
+}
+
+/* Hide default triangle */
+.sidebar details summary::-webkit-details-marker {
+  display: none;
+}
+.sidebar details summary::marker { /* Firefox */
+  display: none;
+}
+
+/* Flex layout for summary */
+.sidebar details summary {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+/* Push the triangle to the right */
+.sidebar details summary::after {
+  content: "▶"; /* triangle symbol */
+  margin-left: auto; /* pushes it to the far right */
+  transition: transform 0.2s ease;
+}
+
+/* Rotate triangle when details is open */
+.sidebar details[open] summary::after {
+  transform: rotate(90deg);
+}
+
+.submenu li {
+ color:black;
+}
+
+.submenu li:hover {
+  background-color: rgb(66, 133, 244);
+  color: white;
+}
+
+.sidebar-icon {
+  margin-right: 10px; /* adjust spacing */
+}
+
+

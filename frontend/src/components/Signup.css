@@ -1,0 +1,130 @@
+
+* {
+  font-family: 'VT323', monospace;
+}
+/* Main container */
+.container {
+  text-align: center;
+  width: 600px;
+  margin: 10px auto;
+}
+
+/* Gradient heading */
+.container-caption h2 {
+  font-size: 24px;
+  font-weight: bold;
+  color:red ;
+  margin-bottom: 15px;
+}
+
+.highlight{
+    color: blue;
+}
+
+.custom-line {
+  border: none;               /* remove default style */
+  height: 3px;                /* thickness */
+  background-color: grey;     /* color */
+  width: 100vw;               /* full viewport width */
+  margin: 20px 0;             /* vertical spacing */
+  display: block;             /* ensures it takes full width */
+}
+
+.login-footer{
+  text-align: center;
+  
+}
+
+/* Image */
+.container-img .img {
+  width: 195px;
+  height: auto;
+  border-radius: 12px;
+  margin-bottom: 0px;
+}
+
+/* Sub-heading */
+.container-captions h2 {
+  font-size: 20px;
+  font-weight: bold;
+  color: #000;
+}
+
+/* Signup form box */
+.signup-formx {
+  background: #1850eb;
+  border-radius: 15px;
+  padding: 15px;
+  color: white;
+  margin-top: 20px;
+}
+
+/* Table layout */
+.signup-formx table {
+  width: 95%;
+  
+}
+
+.signup-formx td {
+  padding: 5px;
+  margin: 5px;
+  
+
+}
+
+/* Inputs */
+.signup-formx input[type="text"],
+.signup-formx input[type="email"],
+.signup-formx input[type="password"] {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 0px;
+  border-color: white;
+  outline: none;
+  color: white;
+  font-size: 14px;
+  background: #1850eb;
+}
+
+.signup-formx select {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 0px;
+  border-color: white;
+  outline: none;
+  color: white;
+  font-size: 14px;
+  background: #1850eb;
+}
+
+.signup-formx select option{
+  color: black;
+}
+
+/* Submit button */
+.signup-formx input[type="submit"] {
+  width: 95%;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  background: #2563eb;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 15px;
+  transition: background 0.3s;
+}
+
+.signup-formx input::placeholder {
+  color: white;   /* Change placeholder text color */
+  opacity: 1;    /* Ensure full visibility */
+}
+
+
+
+.signup-formx input[type="submit"]:hover {
+  background: #1e40af;
+}
+
+

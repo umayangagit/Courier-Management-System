@@ -1,0 +1,109 @@
+.page-layout {
+  display: flex; /* Sidebar + Content side by side */
+}
+
+.pickupdetails-container {
+  max-width: 95%;
+  margin: 30px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  font-family: Arial, sans-serif;
+}
+
+.pickupdetails-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.nic-search {
+  display: block;
+  margin: 0 auto 20px auto;
+  padding: 8px 12px;
+  width: 250px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.add-pickup-btn {
+  display: block;
+  margin: 0 0 15px auto;
+  padding: 8px 16px;
+  background: black;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.3s ease;
+}
+
+.add-pickup-btn:hover {
+  background: #0056b3;
+}
+
+.pickupdetails-table-wrapper {
+  max-height: 318px;   /* adjust height as you need */
+  overflow-y: auto;    /* vertical scroll */
+  overflow-x: auto;    /* horizontal scroll (if columns overflow) */
+}
+
+
+.pickupdetails-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.pickupdetails-table th,
+.pickupdetails-table td {
+  border: 1px solid #ddd;
+  padding: 6px;
+  text-align: left;
+}
+
+.pickupdetails-table th {
+  background: #f5f5f5;
+  color: #333;
+}
+
+.pickupdetails-table tr:nth-child(even) {
+  background: #fafafa;
+}
+
+.action-btn {
+  padding: 6px 12px;
+  background: #28a745;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: background 0.3s ease;
+}
+
+.action-btn:hover {
+  background: #1e7e34;
+}
+
+/* Status badge */
+.status-badge {
+  padding: 2px 15px 4px 15px;
+  border-radius: 20px;
+  font-size: 9px;
+  font-weight: bold;
+  color: white;
+}
+
+.pending { background-color: orange; }
+.assigned { background-color: rgb(81, 81, 202); }
+.pickedup { background-color: purple; }
+.atwarehousehub { background-color: blue; }
+.intransit { background-color: teal; }
+.completed { background-color: green; }
+.cancelled { background-color: red; }
+
+

@@ -1,0 +1,69 @@
+/* PickupDetails.css */
+
+.pickup-details-container {
+    max-width: 80%;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    font-family: 'Arial', sans-serif;
+}
+
+.pickup-details-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.pickup-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+.pickup-table th,
+.pickup-table td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+    word-wrap: break-word;
+}
+
+.pickup-table th {
+    background-color: #4285f4;
+    color: #fff;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.pickup-table tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.pickup-table tr:hover {
+    background-color: #f1f1f1;
+    transition: 0.3s;
+}
+
+@media (max-width: 768px) {
+    .pickup-details-container {
+        padding: 10px;
+    }
+
+    .pickup-table th,
+    .pickup-table td {
+        padding: 8px 10px;
+        font-size: 14px;
+    }
+
+
+
+
+
+
+
+
+
+    
+}

@@ -1,0 +1,85 @@
+/* ---------------------------
+   MAIN MAP CONTAINER
+---------------------------- */
+.map-wrapper {
+  position: relative; /* FIXED REMOVED */
+  width: 100%;
+  height: 100vh; /* or custom height */
+  overflow: hidden;
+  z-index: 1;
+}
+
+/* ---------------------------
+   MAP SIZE
+---------------------------- */
+.map-wrapper .full-map {
+  height: 100%;
+  width: 100%;
+}
+
+/* ---------------------------
+   POPUP STYLES (Scoped)
+---------------------------- */
+.map-wrapper .leaflet-popup-content-wrapper {
+  background: #f9f9ff;
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-size: 14px;
+  color: #222; /* font removed → use system font */
+}
+
+.map-wrapper .leaflet-popup-tip {
+  background: #f9f9ff;
+}
+
+/* ---------------------------
+   MARKER HOVER EFFECT
+---------------------------- */
+.map-wrapper .leaflet-marker-icon:hover {
+  transform: scale(1.15);
+  transition: transform 0.2s ease;
+  cursor: pointer;
+}
+
+/* ---------------------------
+   MAP LEGEND BOX
+---------------------------- */
+.map-wrapper .map-legend {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: white;
+  padding: 12px;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  z-index: 1000;
+  font-size: 14px; /* keeps size but not font */
+}
+
+/* Legend List */
+.map-wrapper .map-legend ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.map-wrapper .map-legend li {
+  display: flex;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+/* Icons inside legend */
+.map-wrapper .map-legend img {
+  width: 20px;
+  height: 20px;
+  margin-right: 8px;
+}
+
+/* Sample lines */
+.map-wrapper .line-sample {
+  display: inline-block;
+  width: 40px;
+  height: 4px;
+  margin-right: 8px;
+}

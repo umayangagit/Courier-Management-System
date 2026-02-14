@@ -1,0 +1,145 @@
+.login-container {
+  display: flex;
+  height: 100vh;
+  font-family: 'Segoe UI', sans-serif;
+
+}
+
+.login-img {
+  background-color: #f0f4f8;
+  align-items: center;
+  justify-content: center;
+  width: 50%;
+}
+
+.login-container h2 {
+
+  text-align: center;
+}
+
+.h1login{
+  color: white;
+}
+
+.forms {
+  background-color: rgb(49, 49, 235);
+  padding: 20px;
+  border-radius: 18px;
+  margin: 100px;
+}
+
+.forms .login-img .img {
+  max-width: 80%;
+  height: auto;
+}
+
+.login-form {
+  flex: 1;
+
+  width: 30%;
+  background-color: #619dec;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.welcome-title {
+  font-size: 24px;
+  margin-bottom: 50px;
+  color: #333;
+  text-align: center;
+}
+
+.login-form h1 {
+  font-size: 20px;
+  margin-bottom: 20px;
+  color: white;
+  text-align: center;
+  font-size: 40px;
+}
+
+.login-form input {
+  width: 80%;
+  padding: 12px 15px;
+  margin: 25px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+  border-radius: 20px;
+  margin-left: 50px;
+}
+
+.form-links {
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+.forgot-link {
+  color: white;
+  position: absolute;
+  left: 914px;
+  text-decoration: none;
+  font-size: 14px;
+  margin-bottom: 200px;
+
+}
+
+.forgot-link:hover {
+  text-decoration: underline;
+}
+
+.login-btn {
+  width: 88% !important;
+  padding: 12px !important;
+  background-color: #007bff !important;
+  color: white !important;
+  font-weight: 600 !important;
+  border: 2px solid white !important;
+  border-radius: 26px !important;
+  font-size: 16px !important;
+  cursor: pointer !important;
+  margin-bottom: 20px !important;
+  margin-left: 25px !important;
+}
+
+
+.login-btn:hover {
+  background-color: #5fadf2;
+}
+
+.signup-btn {
+  width: 88%;
+  padding: 12px;
+  background-color: #007bff;
+  color: white;
+  border: 2px solid white;
+  border-radius: 26px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-bottom: 40px;
+  margin-left: 25px;
+}
+
+.signup-btn:hover {
+  background-color: #5fadf2;
+}
+
+.lines {
+  margin-bottom: 20px;
+}
+
+.line1 {
+  width: 14%;
+  position: absolute;
+  left: 865px;
+  background-color: white;
+  height: 5px;
+}
+
+.line2 {
+  width: 14%;
+  position: absolute;
+  right: 170px;
+  background-color: white;
+  height: 5px;
+}

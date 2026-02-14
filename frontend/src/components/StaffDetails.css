@@ -1,0 +1,490 @@
+.staff-container {
+  width: 1130px;
+  margin: 0px 0px 10px auto;
+  padding: 20px;
+  background: #f9f9fb;
+  border-radius: 10px;
+  font-family: Arial, sans-serif;
+}
+
+/* scrollable body */
+.table-scroll {
+  max-height: 304px;      /* adjust this height = ~10 rows */
+  overflow-y: auto;       /* scroll only vertically */
+  display: block;
+}
+
+/* keep table full width */
+.table-scroll table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+/* sticky header */
+.table-scroll thead {
+  position: sticky;
+  top: 0;
+  background: #000080;  /* header color */
+  color: white;
+  z-index: 1;
+}
+
+
+.staff-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+.staff-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.staff-table thead {
+  background: #1850eb;
+  color: white;
+}
+
+.staff-table th{
+  padding: 3px;
+  border: 1px solid #ddd;
+  text-align: center;
+  background-color: #000080;
+  font-size: 13px;
+}
+
+.staff-table td {
+  padding: 3px;
+  border: 1px solid #ddd;
+  text-align: center;
+  font-size: 12px;
+ 
+}
+.staff-table tr:nth-child(odd) {
+  background-color: #87AFFF;   /* 1st, 3rd, 5th rows */
+}
+
+.staff-table tr:nth-child(even) {
+  background-color: #B0C4DE;
+}
+
+.staff-table tr:hover {
+  background-color: #e9f0ff;
+}
+
+/* Status badge */
+.status-badge {
+  padding: 2px 15px 4px 15px;
+  border-radius: 20px;
+  font-size: 9px;
+  font-weight: bold;
+  color: white;
+}
+
+.status-badge.active {
+  background-color: #05b00b; /* green */
+}
+
+.status-badge.available {
+  background-color: #05b00b; /* green */
+}
+
+.status-badge.inprogress {
+  background-color: #4169e1; /* green */
+}
+
+.status-badge.maintenance {
+  background-color: #fd7e14; /* green */
+}
+
+.status-badge.inuse {
+  background-color: #4169e1; /* red */
+}
+
+.status-badge.inactive {
+  background-color: #d63031; /* red */
+}
+
+.pending { background-color: orange; }
+.assigned { background-color: rgb(81, 81, 202); }
+.pickedup { background-color: purple; }
+.atwarehousehub { background-color: blue; }
+.intransit { background-color: teal; }
+.oufordelivery { background-color: #ff0783; }
+.delivered { background-color: green; }
+.cancelled { background-color: red; }
+.completed { background-color: #28a745; }
+
+.page-layout {
+  display: flex;
+  flex-direction: column; 
+  align-items: flex-start; 
+  justify-content: center;
+  background: #f9f9fb;
+}
+
+
+.search-addstaff {
+    display: flex;
+    gap: 460px;
+}
+.dashboard-container {
+  font-family: "Poppins", sans-serif;
+  width: 1130px;
+  margin: 0px 25px 10px auto;
+  padding: 20px;
+  background: #f9f9fb;
+  border-radius: 10px;
+  
+}
+.add-staff-box {
+    margin-right: 10px;
+}
+
+/* Cards container */
+.stats-cards {
+  display: flex;
+  gap: 180px;
+  margin-bottom: 30px;
+}
+
+.stat-card {
+  width: 250px;           /* narrower */
+  padding: 8px 0;         /* small top/bottom padding */
+  background: #00154d;
+  color: white;
+  text-align: center;
+  border-radius: 5px;
+  box-shadow: 0px 3px 6px rgba(0,0,0,0.2);
+}
+
+.stat-card h3 {
+  font-size: 24px;        /* smaller title */
+  margin: 5px 0;  
+  color: white;        /* reduce vertical spacing */
+}
+
+.stat-card p {
+  font-size: 34px;        /* smaller number */
+  font-weight: bold;
+  margin: 5px 0;          /* reduce spacing */
+}
+
+
+/* Search section */
+.search-section {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 0px;
+}
+.search-box {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ccc;
+  border-radius: 18px;   /* smaller round edges */
+  overflow: hidden;
+  flex: 1;
+  height: 30px;
+      /* optional: limit width */
+}
+
+.search-box input {
+  border: none;
+  padding: 0px 16px;     /* reduced padding */
+  flex: 1;
+  outline: none;
+  font-size: 12px; 
+  width: 100px;      /* smaller text */
+}
+
+.search-box button {
+  background: #4169e1;
+  color: white;
+  border: none;
+  padding: 7px 75px 15px 35px;     /* reduced button size */
+  font-size: 12px;       /* smaller button text */
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 50px; /* match box */
+  width: 100px;
+  height: 30px;
+}
+
+.search-box button:hover {
+  background: #27408b;
+}
+
+
+/* Add staff button */
+.add-staff {
+  text-align: right;
+}
+
+.add-staff button {
+  background: #4169e1;
+  color: white;
+  padding: 5px 20px 5px 20px;
+  border: none;
+  font-weight: bold;
+  font-size:12px ;
+  border-radius: 5px;
+  cursor: pointer;
+  box-shadow: 2px 4px 8px rgba(0,0,0,0.2);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.add-staff button:hover {
+  background: #27408b;
+}
+
+button a {
+  text-decoration: none;
+  color: white;
+  
+}
+/* 🔹 Modal Overlay (dark background behind modal) */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+/* 🔹 Modal Box */
+.modal {
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  width: 420px;
+  max-width: 95%;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+  animation: slideDown 0.3s ease-out;
+}
+
+/* 🔹 Title */
+.modal h2 {
+  margin-top: 0;
+  margin-bottom: 15px;
+  font-size: 20px;
+  font-weight: bold;
+  text-align: center;
+  color: #333;
+}
+
+/* 🔹 Input Fields */
+.modal input,
+.modal select {
+  width: 100%;
+  padding: 10px;
+  margin: 0px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+  transition: border 0.2s ease;
+}
+
+.modal input:focus,
+.modal select:focus {
+  border-color: #007bff;
+}
+
+/* 🔹 Modal Actions */
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+/* 🔹 Buttons */
+.modal-actions button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.2s ease;
+}
+
+.modal-actions button[type="submit"] {
+  background: #007bff;
+  color: #fff;
+}
+
+.modal-actions button[type="submit"]:hover {
+  background: #0056b3;
+}
+
+.modal-actions button[type="button"] {
+  background: #ccc;
+  color: #333;
+}
+
+.modal-actions button[type="button"]:hover {
+  background: #999;
+}
+
+/* 🔹 Animation */
+@keyframes slideDown {
+  from {
+    transform: translateY(-20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.icon-btn-update {
+  cursor: pointer;
+}
+
+.icon-btn-delete {
+  cursor: pointer;
+  color: red;
+}
+.icon-btn-update:hover {
+  color: #747474;
+}
+
+.connect-branch-td{
+  align-items: left;
+}
+
+.action-td {
+  cursor: pointer;
+}
+
+.status-badge-payment {
+  padding: 2px 15px 4px 15px;
+  border-radius: 60px;
+  font-size: 8px;
+  font-weight: 500;
+  color: white;
+}
+
+.paid {
+  background: #31e200; /* green */
+}
+
+.awaiting {
+  background: #ff4d00; /* orange */
+}
+
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+.modal-box {
+  background: white;
+  width: 420px;            /* made slightly smaller */
+  max-height: 80vh;
+  overflow-y: auto;
+  padding: 12px 16px;      /* reduced padding */
+  border-radius: 8px;      /* tighter corner radius */
+  font-size: 0.9rem;       /* reduced font size */
+  line-height: 1.3;        /* reduced text spacing */
+  animation: fadeIn 0.25s ease;
+}
+
+.modal-box h2, 
+.modal-box h3,
+.modal-box p,
+.modal-box label {
+  font-size: 0.9rem;        /* smaller headings + labels */
+}
+
+.modal-box input,
+.modal-box select,
+.modal-box textarea {
+  font-size: 0.85rem;       /* reduce input font */
+  padding: 6px 8px;         /* reduce input padding */
+}
+
+.close-modal {
+  margin-top: 12px;
+  padding: 8px 16px;        /* reduced button size */
+  background: crimson;
+  border: none; 
+  color: #fff;
+  font-size: 0.85rem;       /* reduce button text */
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+
+
+
+.view-action{
+  padding: 2px 15px 4px 15px;
+  border-radius: 4px;
+  background-color: #2121ff;
+  font-size: 9px;
+  font-weight: bold;
+  color: white;
+}
+/* Modal Overlay */
+.details-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.details-table td {
+  padding: 8px 12px;
+  border-bottom: 1px solid #ddd;
+}
+
+.details-table td:first-child,
+.details-table td:nth-child(3) {
+  font-weight: bold;
+  width: 20%; /* label column */
+}
+
+.details-table td:nth-child(2),
+.details-table td:nth-child(4) {
+  width: 30%; /* value column */
+}
+
+.modal-box {
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  width: 80%;
+  max-width: 900px;
+}
+
+.close-modal {
+  padding: 10px 20px;
+  background: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+.close-modal:hover {
+  background: #0056b3;
+}
+

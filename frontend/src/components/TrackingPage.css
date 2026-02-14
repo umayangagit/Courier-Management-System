@@ -1,0 +1,156 @@
+/* Page wrapper */
+.tracking-wrapper {
+  width: 95%;
+  padding: 40px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.page-layout {
+  align-items: center;
+}
+
+/* Title */
+.tracking-title {
+  font-size: 32px;
+  font-weight: bold;
+  color: #000;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+/* Search Box */
+.tracking-search-box {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30px;
+  justify-content: center;
+}
+
+.tracking-search-box input {
+  padding: 10px 10px;
+  width: 420px;
+  font-size: 16px;
+  border: 2px solid #4285f4;
+  outline: none;
+}
+
+.track-btn {
+  background: #4285f4;
+  border: none;
+  padding: 14px 25px;
+  color: #fff;
+  border-radius: 0px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s ease-in-out;
+}
+
+.track-btn:hover {
+  background: #296ad6;
+}
+
+/* Timeline layout */
+.timeline-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  width: 100%;
+  position: relative;
+  margin-top: 30px;
+}
+
+.timeline-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+  position: relative;
+}
+
+/* Icons */
+.timeline-icon {
+  width: 35px;
+  height: 35px;
+  background: #c8c9c8;
+  color: rgb(0, 0, 0);
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 10;
+  margin-bottom: 10px;
+}
+
+.timeline-icon.active {
+  background: rgb(0, 38, 255) !important;
+  color: rgb(255, 255, 255) !important;
+}
+
+/* Lines */
+.timeline-line {
+  position: absolute;
+  top: 17px;
+  left: 50%;
+  width: 100%;
+  height: 5px;
+  background: #c8c9c8;
+  z-index: 1;
+}
+
+.timeline-line.active {
+  background: rgb(0, 38, 255) !important;
+}
+
+/* Badge colors (your colors) */
+.pending {
+  background-color: orange;
+}
+
+.assigned {
+  background-color: rgb(81, 81, 202);
+}
+
+.pickedup {
+  background-color: purple;
+}
+
+.atwarehousehub {
+  background-color: blue;
+}
+
+.intransit {
+  background-color: teal;
+}
+
+.atfinalwarehousehub {
+  background-color: rgb(6, 173, 229);
+}
+
+.outfordelivery {
+  background-color: #ff0783;
+}
+
+.delivered {
+  background-color: green;
+}
+
+.cancelled {
+  background-color: red;
+}
+
+.completed {
+  background-color: #28a745;
+}
+
+/* Badge style */
+.status-badge {
+  margin-top: 8px;
+  padding: 6px 12px;
+  border-radius: 20px;
+  color: white;
+  font-size: 9px;
+  text-align: center;
+  font-weight: bold;
+}
